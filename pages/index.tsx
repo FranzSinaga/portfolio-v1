@@ -46,24 +46,6 @@ const PROJECTS = [
       "Collection of developer tools in one app, from UUID, QR and password generators to JWT, Base64 and URL encoders, a JSON formatter and converters, all running entirely in the browser",
     tech: ["SvelteKit", "Svelte 5", "Tailwind CSS", "shadcn-svelte"],
   },
-  {
-    title: "Portfolio V2",
-    detail:
-      "Portfolio website version 2 built with Next.js and Tailwind CSS, animated with anime.js, with a blog powered by Payload CMS",
-    tech: ["Next.js", "Tailwind CSS", "anime.js", "Payload CMS"],
-  },
-  {
-    title: "Web Portfolio",
-    detail:
-      "Building high performance and great user experience portofolio for client using shadcn/ui and Magic UI components",
-    tech: ["Remix", "Tailwind CSS"],
-  },
-  {
-    title: "Portfolio V1",
-    detail:
-      "Portfolio website version 1 was created using Next.js and Flowbite UI components",
-    tech: ["Next.js", "Tailwind CSS"],
-  },
 ];
 
 const SOCIALS = [
@@ -182,7 +164,7 @@ const Home: NextPage = () => {
                   Projects
                 </h2>
               </BlurFade>
-              <div className="mt-10 grid grid-cols-1 gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="mt-10 grid grid-cols-1 gap-x-10 gap-y-12 sm:grid-cols-2">
                 {PROJECTS.map((project, index) => (
                   <BlurFade key={project.title} inView delay={0.1 + index * 0.1}>
                     <ProjectCards index={index + 1} {...project} />
