@@ -5,8 +5,8 @@ interface Props {
   title: string;
   detail: string;
   tech: string[];
-  GithubLink: string;
-  Link: string;
+  GithubLink?: string;
+  Link?: string;
 }
 
 const ProjectCards = ({
