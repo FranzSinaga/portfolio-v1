@@ -45,6 +45,11 @@ body {
   scroll-behavior: smooth;
 }
 
+/* keep anchor targets clear of the sticky nav */
+html {
+  scroll-padding-top: 6rem;
+}
+
 body {
   background: var(--color-paper);
   color: var(--color-ink-2);
