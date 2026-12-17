@@ -1,5 +1,7 @@
 # portfolio-v1
 
+> **This is version 1 of my portfolio.** The latest version lives in [portfolio-v2](https://github.com/FranzSinaga/portfolio-v2).
+
 Franz Sinaga's personal portfolio site, a single page built with [Next.js](https://nextjs.org/) 16 (Pages Router), React 18, TypeScript, Tailwind CSS and [Motion](https://motion.dev/).
 
 ## Development
