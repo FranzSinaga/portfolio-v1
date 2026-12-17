@@ -5,3 +5,16 @@
 minimumReleaseAgeExclude:
   - caniuse-lite
   - electron-to-chromium
+  # ponytail: next 16.5.3 is a security patch published < 24h before it was
+  # pinned. Exact versions only, so any other next release is still checked.
+  # Dead weight once 16.5.3 is older than 24h; delete on the next next bump.
+  - next@16.5.3
+  - '@next/env@16.5.3'
+  - '@next/swc-darwin-arm64@16.5.3'
+  - '@next/swc-darwin-x64@16.5.3'
+  - '@next/swc-linux-arm64-gnu@16.5.3'
+  - '@next/swc-linux-arm64-musl@16.5.3'
+  - '@next/swc-linux-x64-gnu@16.5.3'
+  - '@next/swc-linux-x64-musl@16.5.3'
+  - '@next/swc-win32-arm64-msvc@16.5.3'
+  - '@next/swc-win32-x64-msvc@16.5.3'
